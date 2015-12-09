@@ -2,7 +2,7 @@
 
 Three types of input are required for tagdigger_interactive.py:
 
-(1) FASTQ file(s)
+(1) [FASTQ file(s)](https://github.com/lvclark/tagdigger/wiki/FASTQ-input)
 
 (2) Tag sequences (any of six formats, with optional file to specify subset of markers)
 
