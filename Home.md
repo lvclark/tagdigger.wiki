@@ -8,6 +8,6 @@ Available programs are:
 
 An additional file, tagdigger_fun.py, contains functions used by the above programs, and is required for those programs to run.
 
-The programs TagDigger perform separate but related tasks.  None of the programs necessarily needs to be run before any of the others (although output of tag_manager.py can be used as input for tagdigger_interactive.py).
+The programs in TagDigger perform separate but related tasks.  None of the programs necessarily needs to be run before any of the others (although output of tag_manager.py can be used as input for tagdigger_interactive.py).
 
 For some tutorial information on TagDigger, see my [lab meeting presentation](https://sites.google.com/site/lindsayvclarkgenetics/home/files/151029%20lab%20meeting%20TagDigger.pdf?attredirects=0&d=1).
