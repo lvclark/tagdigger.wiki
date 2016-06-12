@@ -21,7 +21,7 @@ If your FASTQ files have already been split by barcode AND the barcode sequence 
 
 # Output
 
-If multiple barcodes have the sample name within and/or among libraries, the read counts will be added together for all identically-named samples.
+If multiple barcodes have the same sample name within and/or among libraries, the read counts will be added together for all identically-named samples.
 
 A CSV file of read counts is output, with samples in rows and tags in columns.
 
