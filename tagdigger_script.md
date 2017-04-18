@@ -19,3 +19,7 @@ Options for specifying file containing [tag sequences](https://github.com/lvclar
 * --StacksTags, --StacksSNPs, and --StacksAlleles
 * --TASSELSAM
 * --pyRADalleles
+
+Example:
+
+`python tagdigger_script.py -e PstI -w C:\Users\lvclark\Documents\bestSeqProject\ -b mybarcodes.csv -o mycounts.csv -k markerstokeep.txt --UNEAKtags HapMap.fas.txt`
