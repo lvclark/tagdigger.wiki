@@ -6,6 +6,7 @@ Available programs are:
 * **[tagdigger_script.py](https://github.com/lvclark/tagdigger/wiki/tagdigger_script)**: Provides the same functionality as tagdigger_interactive.py, but in a non-interactive format such that it can be run from a bash script or batch file.
 * **[barcode_splitter.py](https://github.com/lvclark/tagdigger/wiki/barcode_splitter)**: Read one or more FASTQ files and a set of barcodes, and output new FASTQ files split by barcode, with barcode and adapter sequence removed.  Optionally, output a table of MD5 checksums for each FASTQ file output.  This program is intended to facilitate the deposit of data to NCBI/EBI/DDBJ for users who don't have access to Linux (or simply prefer that TagDigger interface to that of typical command-line software).
 * **[tag_manager.py](https://github.com/lvclark/tagdigger/wiki/tag_manager)**: Identify matching tag sequences between different projects, and generate universal marker names across projects.
+* **[exp_frag_size.py](https://github.com/lvclark/tagdigger/wiki/exp_frag_size)**: For every tag or marker, determine the expected restriction digest fragment size by querying the reference genome.
 
 An additional file, tagdigger_fun.py, contains functions used by the above programs, and is required for those programs to run.
 
