@@ -59,3 +59,7 @@ Tag manager:
 * `consolidateTagSets`: Allowing for multiple tags per marker, and for tag sets that do not completely overlap between old and new markers, make a consolidated set of tags and marker names
 * `allColumns`: Combine all column names into one list
 * `consolidateExtraCols`: Consolidate data from columns with the same column header
+
+New functions to be incorporated into programs
+
+* `remove_monomorphic_loci`: Given a set of imported tags, filter out any belonging to monomorphic loci
